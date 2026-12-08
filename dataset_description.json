@@ -1,0 +1,40 @@
+{
+  "Name": "LOVW-8.5K: derivative ICA-cleaned EEG during handwriting of letters L, O, V and W in 19 sessions",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Srinivas Ravishankar",
+    "Ishayu Ghosh",
+    "Nora Zajzon",
+    "Teng Fei",
+    "Virginia de Sa"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "LOVW-8.5K upstream EEGLAB preprocessing (Ravishankar et al.)",
+      "Description": "EEG acquired with a 32-electrode cap at 1000 Hz (Cz online reference; pen trajectories at 200 Hz synchronised with photodiodes). Only preprocessed data is released: 60 Hz notch and 0.3-70 Hz band-pass, ICA with eye and muscle components removed after manual inspection, then 0.3-40 Hz band-pass with downsampling to the deposited 100 Hz. This deposit holds only that ICA-cleaned 0.3-40 Hz variant."
+    },
+    {
+      "Name": "MNE-BIDS BrainVision conversion (nemar-digestion-framework)",
+      "Version": "0.20.0",
+      "Description": "Each deposited EEGLAB header/data pair was rewritten as BrainVision float32 with signal values preserved to float32 precision. Tablet traces stored as EEG upstream were retyped to MISC without altering samples. No filtering, re-referencing, resampling or epoching was added."
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://huggingface.co/datasets/Ouroboros/LOVW-8.5K/tree/0e813533c238ec868e9736569275d1ba538c1d8a",
+      "Version": "0e813533c238ec868e9736569275d1ba538c1d8a"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://huggingface.co/datasets/Ouroboros/LOVW-8.5K/tree/0e813533c238ec868e9736569275d1ba538c1d8a",
+    "https://huggingface.co/datasets/Ouroboros/LOVW-8.5K",
+    "https://github.com/Srinivas-R/LOVW-8.5K"
+  ],
+  "EthicsApprovals": [
+    "data collection was approved by the UC San Diego Institutional Review Board (protocol #806694)."
+  ],
+  "Version": "1.0.0",
+  "HowToAcknowledge": "Please cite the source record Ravishankar, Ghosh, Zajzon, Fei & de Sa, \"LOVW-8.5K: EEG during handwriting of the letters L, O, V and W\", https://huggingface.co/datasets/Ouroboros/LOVW-8.5K/tree/0e813533c238ec868e9736569275d1ba538c1d8a (Hugging Face commit 0e813533c238ec868e9736569275d1ba538c1d8a, version 1.1.0) and the companion paper Ravishankar et al., Handwriting decoding as a challenging motor task for EEG Foundation Models, NeurIPS Evaluations and Datasets Track, 2026."
+}

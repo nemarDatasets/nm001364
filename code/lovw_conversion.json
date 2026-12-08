@@ -1,0 +1,58 @@
+{
+  "source_url": "https://huggingface.co/datasets/Ouroboros/LOVW-8.5K/tree/0e813533c238ec868e9736569275d1ba538c1d8a",
+  "source_commit": "0e813533c238ec868e9736569275d1ba538c1d8a",
+  "recordings_converted": 19,
+  "recording_hours_measured": 9.325506,
+  "read_routes": {
+    "mne": 18,
+    "scipy-fallback": 1
+  },
+  "task_recordings": {
+    "motorexecution": 11,
+    "motorimagery": 8
+  },
+  "events_outside_samples": 6,
+  "max_signal_relative_difference": 5.944453249008493e-08,
+  "event_types": {
+    "BLINK": "Blink marker present in some sessions (upstream marker table).",
+    "L_fixation": "Go cue: fixation cross during which the letter is written or imagined; use for cue-locked epochs (upstream marker table).",
+    "L_fixation_index": "Go cue: fixation cross during which the letter is written or imagined; use for cue-locked epochs (upstream marker table).",
+    "L_pen_down": "Pen touches the tablet; movement onset in motor-execution sessions only (upstream marker table).",
+    "L_pen_down_index": "Pen touches the tablet; movement onset in motor-execution sessions only (upstream marker table).",
+    "L_pen_up": "Pen leaves the tablet in motor-execution sessions only (upstream marker table).",
+    "L_pen_up_index": "Pen leaves the tablet in motor-execution sessions only (upstream marker table).",
+    "L_shown": "Letter cue onset: the letter is shown for 800 ms (upstream trial structure).",
+    "O_fixation": "Go cue: fixation cross during which the letter is written or imagined; use for cue-locked epochs (upstream marker table).",
+    "O_fixation_index": "Go cue: fixation cross during which the letter is written or imagined; use for cue-locked epochs (upstream marker table).",
+    "O_pen_down": "Pen touches the tablet; movement onset in motor-execution sessions only (upstream marker table).",
+    "O_pen_down_index": "Pen touches the tablet; movement onset in motor-execution sessions only (upstream marker table).",
+    "O_pen_up": "Pen leaves the tablet in motor-execution sessions only (upstream marker table).",
+    "O_pen_up_index": "Pen leaves the tablet in motor-execution sessions only (upstream marker table).",
+    "O_shown": "Letter cue onset: the letter is shown for 800 ms (upstream trial structure).",
+    "V_fixation": "Go cue: fixation cross during which the letter is written or imagined; use for cue-locked epochs (upstream marker table).",
+    "V_fixation_index": "Go cue: fixation cross during which the letter is written or imagined; use for cue-locked epochs (upstream marker table).",
+    "V_pen_down": "Pen touches the tablet; movement onset in motor-execution sessions only (upstream marker table).",
+    "V_pen_down_index": "Pen touches the tablet; movement onset in motor-execution sessions only (upstream marker table).",
+    "V_pen_up": "Pen leaves the tablet in motor-execution sessions only (upstream marker table).",
+    "V_pen_up_index": "Pen leaves the tablet in motor-execution sessions only (upstream marker table).",
+    "V_shown": "Letter cue onset: the letter is shown for 800 ms (upstream trial structure).",
+    "W_fixation": "Go cue: fixation cross during which the letter is written or imagined; use for cue-locked epochs (upstream marker table).",
+    "W_fixation_index": "Go cue: fixation cross during which the letter is written or imagined; use for cue-locked epochs (upstream marker table).",
+    "W_pen_down": "Pen touches the tablet; movement onset in motor-execution sessions only (upstream marker table).",
+    "W_pen_down_index": "Pen touches the tablet; movement onset in motor-execution sessions only (upstream marker table).",
+    "W_pen_up": "Pen leaves the tablet in motor-execution sessions only (upstream marker table).",
+    "W_pen_up_index": "Pen leaves the tablet in motor-execution sessions only (upstream marker table).",
+    "W_shown": "Letter cue onset: the letter is shown for 800 ms (upstream trial structure).",
+    "blank": "Blank screen interval in the trial sequence (upstream trial structure).",
+    "blank_jittered": "Blank screen interval in the trial sequence (upstream trial structure).",
+    "boundary": "EEGLAB boundary between merged recording runs (upstream marker table)."
+  },
+  "variant_buckets": {
+    "chosen": 19,
+    "excluded_0p3_3Hz": 20,
+    "excluded_merged_intermediates": 27,
+    "excluded_other_0p3_40Hz": 12,
+    "excluded_rejected_folder": 3,
+    "total_set": 81
+  }
+}

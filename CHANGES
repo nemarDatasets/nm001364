@@ -1,0 +1,2 @@
+1.0.0 2026-12-08
+  - Initial BIDS derivative release: 19 ICA-cleaned 0.3-40 Hz recordings (9.325506 h measured from the headers) converted from https://huggingface.co/datasets/Ouroboros/LOVW-8.5K/tree/0e813533c238ec868e9736569275d1ba538c1d8a (commit 0e813533c238ec868e9736569275d1ba538c1d8a); acquisition 1000 Hz, deposited 100 Hz.

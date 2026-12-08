@@ -1,0 +1,10 @@
+# Source Metadata
+
+- Title (repository metadata): LOVW-8.5K
+- Upstream title: LOVW-8.5K: EEG during handwriting of the letters L, O, V and W
+- Source URL: https://huggingface.co/datasets/Ouroboros/LOVW-8.5K/tree/0e813533c238ec868e9736569275d1ba538c1d8a
+- Source commit SHA: 0e813533c238ec868e9736569275d1ba538c1d8a
+- Croissant version: 1.1.0
+- License (repository metadata): CC-BY-4.0
+- Creators: Srinivas Ravishankar, Ishayu Ghosh, Nora Zajzon, Teng Fei, Virginia de Sa
+- Code: https://github.com/Srinivas-R/LOVW-8.5K

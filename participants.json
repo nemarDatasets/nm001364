@@ -1,0 +1,5 @@
+{
+  "participant_id": {
+    "Description": "BIDS participant label matching the upstream deposit code for the same person."
+  }
+}
