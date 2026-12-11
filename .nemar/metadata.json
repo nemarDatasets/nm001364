@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "LOVW-8.5K: derivative ICA-cleaned EEG during handwriting of letters L, O, V and W in 19 sessions",
+  "description": "A derivative BIDS conversion of the LOVW-8.5K dataset containing ICA-cleaned EEG (0.3-40 Hz, 100 Hz) recorded while participants handwrote or imagined handwriting the letters L, O, V and W. It comprises 19 recordings from 4 participants, about 9.3 hours in total, covering motor-execution (stylus on tablet) and motor-imagery tasks. Pen-tip velocity and pen-contact traces are retained as MISC channels. The data were converted to BrainVision format without additional filtering, re-referencing or resampling.",
+  "methods_description": "EEG was acquired with a 32-electrode cap at 1000 Hz with Cz as the online reference, and pen trajectories were recorded at 200 Hz, synchronised with photodiodes. Upstream preprocessing in EEGLAB applied a 60 Hz notch and a 0.3-70 Hz band-pass, then ICA with eye and muscle components removed after manual inspection, then a 0.3-40 Hz band-pass and downsampling to 100 Hz. The EEGLAB files were converted to BrainVision float32 with MNE-BIDS.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Srinivas Ravishankar": {},
     "Ishayu Ghosh": {},
@@ -8,14 +13,26 @@
     "Teng Fei": {},
     "Virginia de Sa": {}
   },
-  "title": "LOVW-8.5K: derivative ICA-cleaned EEG during handwriting of letters L, O, V and W in 19 sessions",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "handwriting"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "motor execution"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "independent component analysis"
+    }
   ],
-  "resource_type_specific": "EEG Dataset",
   "related_identifiers": [
     {
       "identifier": "https://github.com/nemarDatasets/nm001364",
@@ -27,6 +44,11 @@
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
   ],
   "sizes": [
     "435 MB (47 files)"
@@ -40,30 +62,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "A derivative BIDS conversion of the LOVW-8.5K dataset, containing ICA-cleaned EEG (0.3-40 Hz, 100 Hz sampling) recorded while four participants handwrote or imagined handwriting of the letters L, O, V and W. It comprises 19 recordings (about 9.3 hours) across motor execution (stylus on tablet) and motor imagery sessions, with pen-trajectory traces stored as MISC channels. The data were converted to BrainVision format without additional filtering, re-referencing or resampling.",
-  "methods_description": "EEG was acquired with a 32-electrode cap at 1000 Hz with a Cz online reference, and pen trajectories were recorded at 200 Hz and synchronised with photodiodes. Upstream preprocessing in EEGLAB applied a 60 Hz notch and a 0.3-70 Hz band-pass, then ICA with eye and muscle components removed after manual inspection. A 0.3-40 Hz band-pass and downsampling to 100 Hz followed. The files were converted to BrainVision float32 with MNE-BIDS.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "handwriting"
-    },
-    {
-      "term": "motor execution"
-    },
-    {
-      "term": "motor imagery"
-    },
-    {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "ICA-cleaned"
-    },
-    {
-      "term": "EEG foundation models"
-    }
-  ],
-  "source_hash": "8fca4a874672f2c91896f467cf0d5611a0197fae563285c4174a2bfc47395ef3"
+  "source_hash": "71000fc42f444f114ca078a2bf6b456b6285472b94075279a2bd1798c92cf319"
 }
