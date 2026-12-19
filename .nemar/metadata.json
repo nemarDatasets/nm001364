@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "LOVW-8.5K: derivative ICA-cleaned EEG during handwriting of letters L, O, V and W in 19 sessions",
-  "description": "A derivative BIDS conversion of the LOVW-8.5K dataset containing ICA-cleaned EEG (0.3-40 Hz, 100 Hz) recorded while participants handwrote or imagined handwriting the letters L, O, V and W. It comprises 19 recordings from 4 participants, about 9.3 hours in total, covering motor-execution (stylus on tablet) and motor-imagery tasks. Pen-tip velocity and pen-contact traces are retained as MISC channels. The data were converted to BrainVision format without additional filtering, re-referencing or resampling.",
-  "methods_description": "EEG was acquired with a 32-electrode cap at 1000 Hz with Cz as the online reference, and pen trajectories were recorded at 200 Hz, synchronised with photodiodes. Upstream preprocessing in EEGLAB applied a 60 Hz notch and a 0.3-70 Hz band-pass, then ICA with eye and muscle components removed after manual inspection, then a 0.3-40 Hz band-pass and downsampling to 100 Hz. The EEGLAB files were converted to BrainVision float32 with MNE-BIDS.",
+  "description": "A derivative BIDS conversion of the LOVW-8.5K dataset containing ICA-cleaned EEG recorded while four participants handwrote or imagined handwriting the letters L, O, V and W. The 19 recordings (about 9.3 hours) were acquired at 1000 Hz with a 32-electrode cap and are deposited at 100 Hz with a 0.3-40 Hz band-pass. Pen-tip velocity and pen-contact traces from the tablet are included as MISC channels. Data cover both motor-execution (stylus on tablet) and motor-imagery tasks, supporting handwriting decoding research with EEG.",
+  "methods_description": "EEG was acquired with a 32-electrode cap at 1000 Hz with a Cz online reference, and pen trajectories were recorded at 200 Hz and synchronised with photodiodes. Upstream preprocessing in EEGLAB applied a 60 Hz notch and 0.3-70 Hz band-pass, then ICA with eye and muscle components removed after manual inspection, then a 0.3-40 Hz band-pass and downsampling to 100 Hz. The deposited files were converted to BrainVision float32 with MNE-BIDS without further filtering, re-referencing, resampling or epoching.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -60,7 +60,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "71000fc42f444f114ca078a2bf6b456b6285472b94075279a2bd1798c92cf319"
+  "source_hash": "47e7b12c82383c14c5a768dfad4f07877256a1a431e2ccb5e48cb257c1456860"
 }
