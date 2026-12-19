@@ -36,5 +36,6 @@
     "data collection was approved by the UC San Diego Institutional Review Board (protocol #806694)."
   ],
   "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the source record Ravishankar, Ghosh, Zajzon, Fei & de Sa, \"LOVW-8.5K: EEG during handwriting of the letters L, O, V and W\", https://huggingface.co/datasets/Ouroboros/LOVW-8.5K/tree/0e813533c238ec868e9736569275d1ba538c1d8a (Hugging Face commit 0e813533c238ec868e9736569275d1ba538c1d8a, version 1.1.0) and the companion paper Ravishankar et al., Handwriting decoding as a challenging motor task for EEG Foundation Models, NeurIPS Evaluations and Datasets Track, 2026."
+  "HowToAcknowledge": "Please cite the source record Ravishankar, Ghosh, Zajzon, Fei & de Sa, \"LOVW-8.5K: EEG during handwriting of the letters L, O, V and W\", https://huggingface.co/datasets/Ouroboros/LOVW-8.5K/tree/0e813533c238ec868e9736569275d1ba538c1d8a (Hugging Face commit 0e813533c238ec868e9736569275d1ba538c1d8a, version 1.1.0) and the companion paper Ravishankar et al., Handwriting decoding as a challenging motor task for EEG Foundation Models, NeurIPS Evaluations and Datasets Track, 2026.",
+  "DatasetDOI": "10.82901/nemar.nm001364"
 }
